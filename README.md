@@ -127,9 +127,9 @@ flowchart LR
 - [x] New minimal desktop HUD
 - [x] Security hardening and removal of agent mode
 - [ ] 🌟 Completely redesigned web interface
-- [ ] 🌗 Light and dark themes
-- [ ] 🖥️ Multi-monitor support and more HUD settings
-- [ ] ⚡ Faster responses
+- [x] 🌗 Light and dark themes
+- [x] 🖥️ Multi-monitor support and more HUD settings
+- [x] ⚡ Faster responses
 
 ## 🕰️ Project history
 
