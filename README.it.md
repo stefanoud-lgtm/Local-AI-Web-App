@@ -127,9 +127,9 @@ flowchart LR
 - [x] Nuovo HUD desktop minimale
 - [x] Sicurezza rafforzata e rimozione della modalità agente
 - [ ] 🌟 Interfaccia web completamente ridisegnata
-- [ ] 🌗 Tema chiaro e scuro
-- [ ] 🖥️ Supporto multi-monitor e più impostazioni per l'HUD
-- [ ] ⚡ Risposte più veloci
+- [x] 🌗 Tema chiaro e scuro
+- [x] 🖥️ Supporto multi-monitor e più impostazioni per l'HUD
+- [x] ⚡ Risposte più veloci
 
 ## 🕰️ Storia del progetto
 
