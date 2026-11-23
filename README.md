@@ -126,7 +126,7 @@ flowchart LR
 - [x] Secure remote access via Cloudflare Tunnel
 - [x] New minimal desktop HUD
 - [x] Security hardening and removal of agent mode
-- [ ] 🌟 Completely redesigned web interface
+- [x] 🌟 Completely redesigned web interface
 - [x] 🌗 Light and dark themes
 - [x] 🖥️ Multi-monitor support and more HUD settings
 - [x] ⚡ Faster responses
