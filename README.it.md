@@ -23,9 +23,9 @@ Synapse esegue un modello linguistico direttamente sul tuo PC. Niente cloud, nie
 
 ## 🎬 Video
 
-https://github.com/stefanoud-lgtm/Local-AI-Web-App/assets/REPLACE-WITH-VIDEO-LINK
+[**Guarda il video completo ▶**](docs/images/synapse-demo.mp4)
 
-<sub>Video completo: schermata di accesso e una domanda con risposta offline.</sub>
+<sub>Video completo: schermata di accesso e una domanda con risposta offline (35 secondi).</sub>
 
 ## 🖥️ Interfacce
 
