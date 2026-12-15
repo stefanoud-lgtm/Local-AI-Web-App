@@ -77,10 +77,10 @@ L'ambiente di lavoro completo, come finestra del desktop o nel browser: progetti
 Fatto: LLM locale con Ollama, ricerca nei documenti con citazioni, memoria cifrata, voce offline, strumenti e geografia, ricerca web facoltativa, accesso remoto, nuovo HUD, rafforzamento della sicurezza.
 
 Prossimi passi:
-- [ ] Interfaccia web ridisegnata
-- [ ] Temi chiaro e scuro
-- [ ] Supporto a più monitor e più impostazioni per l'HUD
-- [ ] Risposte più veloci
+- [x] Interfaccia web ridisegnata
+- [x] Temi chiaro e scuro
+- [x] Supporto a più monitor e più impostazioni per l'HUD
+- [x] Risposte più veloci
 
 ## 🕰️ Storia del progetto
 
