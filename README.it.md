@@ -97,4 +97,4 @@ Stefano, 17 anni, maker italiano. [Sito web](https://stefanoud-lgtm.github.io/)
 
 Synapse è un software proprietario. Il codice sorgente non è pubblico. Nessuna parte di questo repository (testi, immagini, documentazione) può essere copiata, modificata, ridistribuita o usata a scopo commerciale senza il permesso scritto dell'autore.
 
-Informazioni e collaborazioni: licensing@thexxaixx.uk
+Informazioni e collaborazioni: info@thexxaixx.uk
