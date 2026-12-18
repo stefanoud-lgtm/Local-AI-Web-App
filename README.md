@@ -97,4 +97,4 @@ Stefano, 17-year-old maker from Italy. [Website](https://stefanoud-lgtm.github.i
 
 Synapse is proprietary software. The source code is not public. No part of this repository (text, images, documentation) may be copied, modified, redistributed or used commercially without written permission from the author.
 
-Information and collaborations: licensing@thexxaixx.uk
+Information and collaborations: info@thexxaixx.uk
